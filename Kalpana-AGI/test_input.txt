@@ -1,0 +1,8 @@
+1
+2
+two plus two
+three + 4
+nine times nine
+five minus three
+exit
+3
